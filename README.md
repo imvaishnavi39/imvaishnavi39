@@ -1,14 +1,15 @@
 <h1 align="center">👋 Heyy Vaishnavi here!</h1>
 
 <p align="center">
-A passionate Developer enthusiastic about DSA, MERN Stack, Automation Testing, and Real-Time Applications.
+I am a passionate Software Developer with strong expertise in DSA, Full-Stack Development, and Automation Testing.  
+I love solving problems, building real-time applications, and continuously improving my skills in modern technologies.
 </p>
 
 ---
 
-## 🌐 Connect with me
+## 🌐 Connect with Me
 
-<p align="left">
+<p>
 <a href="https://www.linkedin.com/in/vaishnavi39/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
 <a href="mailto:vaishnavimaurya3939@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://github.com/imvaishnavi39"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
@@ -16,9 +17,9 @@ A passionate Developer enthusiastic about DSA, MERN Stack, Automation Testing, a
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
-### **Languages**
+## **💻 Programming Languages**
 <p>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
 <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
@@ -26,7 +27,7 @@ A passionate Developer enthusiastic about DSA, MERN Stack, Automation Testing, a
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 </p>
 
-### **Frontend**
+## **🎨 Frontend**
 <p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
@@ -35,88 +36,109 @@ A passionate Developer enthusiastic about DSA, MERN Stack, Automation Testing, a
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
 </p>
 
-### **Backend & Tools**
+## **⚙ Tools & Platforms**
 <p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white">
-<img src="https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white">
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white">
+<img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
 </p>
+
+## **🗄 Database**
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+</p>
+
+## **🌱 Soft Skills**
+✔ Problem-Solving  
+✔ Time Management  
+✔ Adaptability  
+✔ Team Collaboration  
 
 ---
 
-## 📊 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=imvaishnavi39&show_icons=true&theme=tokyonight" width="48%">  
+<img src="https://github-readme-stats.vercel.app/api?username=imvaishnavi39&show_icons=true&theme=tokyonight" width="48%">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=imvaishnavi39&theme=tokyonight" width="48%">
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
-
+# 🏆 GitHub Trophies
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=imvaishnavi39&theme=tokyonight&row=1&no-frame=true">
+<img src="https://github-profile-trophy.vercel.app/?username=imvaishnavi39&theme=tokyonight&no-frame=true&row=1">
 </p>
 
 ---
 
-## 🔥 Top Projects
+# 🔥 Top Projects
 
-- 🎟 **Ticket Booking System (Java + JavaFX + MySQL)**  
-  [GitHub Link](https://github.com/imvaishnavi39/BookItNow_)
-
-- 👑 **AlgoVision – Interactive Algorithm Visualizer (N-Queens, Maze Solving)**  
-  Visual animations, recursion, BFS/DFS  
-  [GitHub Link](https://github.com/imvaishnavi39/DSA_Practice_Questions_inCPP)
-
-- 💬 **Real-Time Chat Application (MERN + Socket.io + Cloudinary)**  
-  Secure chat app with JWT Auth  
-  [GitHub Link](https://github.com/imvaishnavi39/AI_Resume_Builder.git)
+### 🎟 Ticket Booking System (Java + JavaFX + MySQL)
+- Built full-stack ticket booking app  
+- DSA-based seat allocation  
+- Secure CRUD with JDBC  
+➡ GitHub: https://github.com/imvaishnavi39/BookItNow_
 
 ---
 
-## 🎓 Training
-
-**Complete Interview Preparation — GeeksForGeeks (Jul–Aug 2024)**  
-✔ DSA, OOPS, Arrays, Linked Lists, Trees, Stacks, Queues, BST  
-✔ Built BST project using Java/C++
+### 👑 AlgoVision – Algorithm Visualizer (N-Queens, Maze Solving)
+- Real-time animations  
+- DFS, BFS, Recursion  
+- Speed controls & UI  
+➡ GitHub: (Your visualizer repo)
 
 ---
 
-## 📜 Certificates
+### 💬 Real-Time Chat Application (MERN + Socket.io)
+- JWT Authentication  
+- Messages + images with Cloudinary  
+➡ GitHub: https://github.com/imvaishnavi39/AI_Resume_Builder.git
 
-- Web & Mobile Testing — Coursera (Jan 2025)  
-- Cloud Computing — NPTEL (Nov 2024)  
-- Complete DSA — GeeksForGeeks  
-- Generative AI — Coursera  
+---
+
+# 🎓 Training
+
+### **Complete Interview Preparation — GeeksForGeeks (Jul–Aug 2024)**
+✔ DSA, Algorithms, OOP  
+✔ Built BST project  
+✔ Competitive coding  
+
+---
+
+# 📜 Certificates
+
+- Web & Mobile Testing — Coursera (2025)  
+- Cloud Computing — NPTEL (2024)  
+- DSA — GeeksForGeeks  
 - Mastering DSA (C/C++) — Udemy  
+- Generative AI — Coursera  
 
 ---
 
-## 🏅 Achievements
+# 🏅 Achievements
 
-- ⭐ **Solved 350+ LeetCode Problems**  
+- ⭐ Solved **350+ LeetCode problems**  
 - 🎖 NCC ‘B’ Certificate Holder  
-- 🧠 Strong in DSA, problem solving & logic building  
+- 🧠 Strong DSA & logic building  
 
 ---
 
-## 🎓 Education
+# 🎓 Education
 
-**B.Tech CSE — Lovely Professional University (CGPA: 6.90)**  
-(2022–Present)
+### **Lovely Professional University (2022–Present)**  
+B.Tech — Computer Science & Engineering  
+CGPA: **6.90**
 
-**Intermediate — 84%**  
-**Matric — 85%**
+### **Intermediate** — 84%  
+### **Matriculation** — 85%
 
 ---
 
 <p align="center">
-🚀 <b>"Keep Learning, Keep Building, Keep Growing."</b>  
+🚀 <b>“Keep Learning, Keep Building, Keep Growing.”</b>
 </p>
